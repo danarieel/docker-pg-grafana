@@ -4,6 +4,11 @@
 
 ---
 
+> **Статус проекта:** legacy-стенд. Его сценарий PostgreSQL + Grafana заменён более полной инфраструктурой в [`infra-lab`](https://github.com/danarieel/infra-lab). Дальнейшее развитие мониторинга, баз данных и self-hosted сервисов ведётся там. Этот репозиторий сохранён для истории; приведённые ниже команды и demo-учётные данные относятся к старому учебному стенду и не предназначены для развёртывания новых систем.
+>
+> **Project status:** legacy lab. Its PostgreSQL + Grafana use case is superseded by the more complete infrastructure in [`infra-lab`](https://github.com/danarieel/infra-lab). Further work on monitoring, databases, and self-hosted services takes place there. This repository is retained for project history; the commands and demo credentials below describe the old learning setup and must not be used for new deployments.
+
+
 ## Русский
 
 Инфраструктурный пет-проект: локальный стек PostgreSQL + Grafana в Docker Compose для визуализации данных.
